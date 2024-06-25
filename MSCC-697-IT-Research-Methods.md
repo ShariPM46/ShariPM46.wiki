@@ -1,0 +1,1 @@
+Why should a professional study research methods? What does it do for a software engineer, data scientist, or information technology professional? We're going to delve into this very question. Tech professionals need more tools than technology, and knowing how to find and critically evaluate information is a bedrock competency every professional needs to master.
