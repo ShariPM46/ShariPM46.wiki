@@ -1,6 +1,7 @@
-# Welcome to Shari's Wiki
+# Shari Plantz-Masters, Ph.D.
 
-## For now, it will serve the classes I teach.
+## This wiki will serve the classes I teach.
 
 ### Fall 2024
 * MSCC 697 C40
+* MSSE 615
